@@ -1009,3 +1009,528 @@ a {
   }
 }
 /* end animation */
+/* start design upgrade — theme polish (pure CSS) */
+::selection {
+  background-color: var(--main-color);
+  color: #fff;
+}
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background-color: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2196f3, #186baf);
+  border-radius: 10px;
+}
+/* logo + landing headline in a theme gradient */
+.header .logo {
+  background: linear-gradient(90deg, #186baf, #2196f3 55%, #00b8d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.landing::after {
+  background: linear-gradient(160deg, #f7fbff 0%, var(--section-color) 55%, #d9efff 100%);
+}
+.landing .text h1 {
+  background: linear-gradient(90deg, #186baf, #2196f3 55%, #00b8d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: -1px;
+}
+.landing .image img {
+  filter: drop-shadow(0 22px 28px rgba(33, 150, 243, 0.35));
+}
+/* section headings become pills that fill with a gradient */
+.main-heading {
+  border-radius: 40px;
+  border-width: 3px;
+  letter-spacing: 1px;
+}
+.main-heading::before {
+  background: linear-gradient(90deg, #186baf, #2196f3);
+}
+.main-heading::after {
+  background: linear-gradient(90deg, #2196f3, #00b8d4);
+}
+/* cards: softer corners, deeper soft shadows, gentle lift */
+.articles .content .box {
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(2, 32, 54, 0.1);
+}
+.articles .content .box:hover {
+  box-shadow: 0 18px 36px rgba(2, 32, 54, 0.16);
+}
+.gallery .box {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(2, 32, 54, 0.1);
+}
+.features .box {
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(2, 32, 54, 0.1);
+}
+.testimonials .content .box {
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(2, 32, 54, 0.08);
+  transition: var(--main-transition);
+}
+.testimonials .content .box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(2, 32, 54, 0.14);
+}
+.team-members .content .box {
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(2, 32, 54, 0.08);
+}
+.services .content .box {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(2, 32, 54, 0.08);
+  transition: var(--main-transition);
+}
+.services .content .box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(2, 32, 54, 0.14);
+}
+/* skill bars in a gradient with rounded ends */
+.our-skills .content .box .progres {
+  border-radius: 30px;
+}
+.our-skills .content .box .prog {
+  background: linear-gradient(90deg, #186baf, #2196f3, #00b8d4);
+  border-radius: 30px;
+}
+/* links: one theme language everywhere */
+/* top navigation — gradient underline that grows on hover */
+.header .container > ul > li > a {
+  position: relative;
+  transition: var(--main-transition);
+}
+.header .container > ul > li > a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #186baf, #00b8d4);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--main-transition);
+}
+.header .container > ul > li > a:hover {
+  color: var(--main-color);
+}
+.header .container > ul > li > a:hover::after {
+  transform: scaleX(1);
+}
+/* mega menu links — soft theme tint on hover */
+.header .container > ul > li:last-child .content .links li a {
+  border-radius: 8px;
+  transition: var(--main-transition);
+}
+.header .container > ul > li:last-child .content .links li a:hover {
+  background-color: rgba(33, 150, 243, 0.08);
+  color: var(--main-color);
+}
+/* article "read more" + service "details" links */
+.articles .content .box a,
+.services .content .box .info a {
+  color: var(--main-color);
+  transition: var(--main-transition);
+}
+.articles .content .box a:hover,
+.services .content .box .info a:hover {
+  color: #186baf;
+}
+/* feature buttons — one theme border and text for all three boxes */
+.features .box .text a {
+  border: 2px solid var(--main-color);
+  color: var(--main-color);
+  border-radius: 30px;
+}
+/* end design upgrade */
+/* start new sections */
+.how-it-works {
+  padding: var(--section-padding);
+  background-color: var(--section-color);
+  position: relative;
+}
+.how-it-works .content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+.how-it-works .content .box {
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(2, 32, 54, 0.08);
+  padding: 40px 25px;
+  text-align: center;
+  position: relative;
+  transition: var(--main-transition);
+}
+.how-it-works .content .box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(2, 32, 54, 0.14);
+}
+.how-it-works .content .box i {
+  font-size: 44px;
+  color: var(--main-color);
+}
+.how-it-works .content .box span {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  font-size: 26px;
+  font-weight: bold;
+  color: rgba(33, 150, 243, 0.18);
+}
+.how-it-works .content .box h3 {
+  margin: 20px 0 12px;
+  font-size: 21px;
+}
+.how-it-works .content .box p {
+  color: #777;
+  line-height: 1.7;
+  margin: 0;
+}
+.events {
+  padding: var(--section-padding);
+}
+.events .info {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto;
+}
+.events .info h3 {
+  font-size: 30px;
+  margin: 0 0 15px;
+}
+.events .info p {
+  color: #777;
+  line-height: 1.8;
+  margin: 0;
+}
+.events .countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 45px auto;
+  flex-wrap: wrap;
+}
+.events .countdown .unit {
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  width: 95px;
+  text-align: center;
+  overflow: hidden;
+  transition: var(--main-transition);
+}
+.events .countdown .unit:hover {
+  border-color: var(--main-color);
+  transform: translateY(-4px);
+}
+.events .countdown .unit span:first-child {
+  display: block;
+  font-size: 34px;
+  font-weight: bold;
+  color: var(--main-color);
+  padding: 14px 0 8px;
+}
+.events .countdown .unit span:last-child {
+  display: block;
+  font-size: 13px;
+  padding: 8px 0;
+  border-top: 1px solid var(--border-color);
+  background-color: var(--fill-color);
+}
+.events form {
+  display: flex;
+  max-width: 520px;
+  margin: 0 auto;
+  background-color: var(--fill-color);
+  border-radius: 40px;
+  padding: 8px;
+  gap: 8px;
+}
+.events form input[type="email"] {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  padding: 10px 18px;
+  outline: none;
+  caret-color: var(--main-color);
+}
+.events form input[type="submit"] {
+  border: none;
+  border-radius: 30px;
+  padding: 12px 26px;
+  background: linear-gradient(90deg, #186baf, #2196f3);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: var(--main-transition);
+}
+.events form input[type="submit"]:hover {
+  opacity: 0.88;
+}
+.pricing-plans {
+  padding: var(--section-padding);
+  background-color: var(--section-color);
+  position: relative;
+}
+.pricing-plans .content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+.pricing-plans .box {
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(2, 32, 54, 0.08);
+  padding: 35px 25px;
+  text-align: center;
+  position: relative;
+  transition: var(--main-transition);
+}
+.pricing-plans .box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(2, 32, 54, 0.14);
+}
+.pricing-plans .box > i {
+  font-size: 40px;
+  color: var(--main-color);
+}
+.pricing-plans .box h3 {
+  font-size: 22px;
+  margin: 18px 0 8px;
+}
+.pricing-plans .box .price {
+  color: #777;
+  margin-bottom: 22px;
+}
+.pricing-plans .box .price span {
+  font-size: 38px;
+  font-weight: bold;
+  color: var(--main-color);
+}
+.pricing-plans .box ul {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  text-align: left;
+}
+.pricing-plans .box ul li {
+  padding: 11px 4px;
+  border-top: 1px solid #eee;
+  color: #555;
+}
+.pricing-plans .box ul li i {
+  color: var(--main-color);
+  margin-right: 8px;
+}
+.pricing-plans .box ul li.off {
+  color: #bbb;
+}
+.pricing-plans .box ul li.off i {
+  color: #e57373;
+}
+.pricing-plans .box a {
+  display: inline-block;
+  padding: 11px 28px;
+  border: 2px solid var(--main-color);
+  border-radius: 30px;
+  color: var(--main-color);
+  font-weight: bold;
+  text-decoration: none;
+  transition: var(--main-transition);
+}
+.pricing-plans .box a:hover {
+  background: linear-gradient(90deg, #186baf, #2196f3);
+  color: #fff;
+}
+.pricing-plans .box.popular {
+  border: 2px solid var(--main-color);
+}
+.pricing-plans .box.popular .label {
+  position: absolute;
+  top: 22px;
+  right: -1px;
+  background: linear-gradient(90deg, #186baf, #2196f3);
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 20px 0 0 20px;
+}
+.top-stories {
+  padding: var(--section-padding);
+}
+.top-stories .holder {
+  display: flex;
+  gap: 30px;
+  background-color: var(--fill-color);
+  border-radius: 14px;
+  padding: 25px;
+}
+.top-stories .list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.top-stories .list li {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 16px 18px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  transition: var(--main-transition);
+}
+.top-stories .list li:hover {
+  background: linear-gradient(90deg, #186baf, #2196f3);
+  color: #fff;
+}
+.top-stories .list li span {
+  color: #999;
+  transition: var(--main-transition);
+}
+.top-stories .list li:hover span {
+  color: #d6ecfd;
+}
+.top-stories .preview {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.top-stories .preview img {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.top-stories .preview p {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 0;
+  font-weight: bold;
+}
+@media (max-width: 767px) {
+  .top-stories .holder {
+    flex-direction: column;
+  }
+}
+.stats {
+  padding: 60px 0;
+  background: linear-gradient(90deg, #186baf, #2196f3 55%, #00b8d4);
+}
+.stats .content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+}
+.stats .box {
+  text-align: center;
+  color: #fff;
+}
+.stats .box i {
+  font-size: 34px;
+}
+.stats .box .number {
+  display: block;
+  font-size: 38px;
+  font-weight: bold;
+  margin: 12px 0 4px;
+}
+.stats .box .text {
+  font-size: 15px;
+  opacity: 0.85;
+}
+.request-a-discount {
+  display: flex;
+  flex-wrap: wrap;
+}
+.request-a-discount .info {
+  flex: 1;
+  min-width: 300px;
+  background: linear-gradient(160deg, #186baf, #2196f3 60%, #00b8d4);
+  color: #fff;
+  padding: 60px 45px;
+  text-align: center;
+}
+.request-a-discount .info h3 {
+  font-size: 30px;
+  margin: 0 0 15px;
+}
+.request-a-discount .info p {
+  line-height: 1.8;
+  margin: 0 auto 30px;
+  max-width: 420px;
+}
+.request-a-discount .info img {
+  width: 220px;
+  max-width: 80%;
+  border-radius: 14px;
+}
+.request-a-discount form {
+  flex: 1;
+  min-width: 300px;
+  padding: 60px 45px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #fff;
+}
+.request-a-discount form h3 {
+  font-size: 26px;
+  margin: 0 0 8px;
+  text-align: center;
+}
+.request-a-discount form input,
+.request-a-discount form textarea {
+  border: none;
+  border-bottom: 2px solid var(--border-color);
+  background-color: var(--fill-color);
+  padding: 14px 16px;
+  outline: none;
+  caret-color: var(--main-color);
+  transition: var(--main-transition);
+  font-family: inherit;
+}
+.request-a-discount form input:focus,
+.request-a-discount form textarea:focus {
+  border-bottom-color: var(--main-color);
+}
+.request-a-discount form textarea {
+  height: 130px;
+  resize: none;
+}
+.request-a-discount form input[type="submit"] {
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #186baf, #2196f3);
+  color: #fff;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 14px;
+  cursor: pointer;
+  transition: var(--main-transition);
+}
+.request-a-discount form input[type="submit"]:hover {
+  opacity: 0.88;
+}
+/* end new sections */
