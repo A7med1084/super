@@ -19,6 +19,12 @@ A fully responsive, superhero-themed landing page built with pure **HTML & CSS**
 - **Team Members** — the team behind the world
 - **Services & How It Works** — services with a step-by-step guide
 - **Our Skills** — animated skill progress bars
+- **How It Works** — three steps from idea to launch
+- **Events** — next event with a countdown and a subscribe form
+- **Pricing Plans** — three plans, the middle one highlighted as most popular
+- **Top Stories** — most-read hero stories with a featured preview
+- **Stats** — heroes, stories, comics and awards in numbers
+- **Request a Discount** — offer panel with a request form
 - **Footer** — links, contact info and social icons
 
 ## Features
